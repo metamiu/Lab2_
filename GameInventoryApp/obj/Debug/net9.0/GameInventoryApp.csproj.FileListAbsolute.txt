@@ -1,0 +1,14 @@
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\bin\Debug\net9.0\GameInventoryApp.deps.json
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\bin\Debug\net9.0\GameInventoryApp.dll
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\bin\Debug\net9.0\GameInventoryApp.pdb
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.AssemblyInfoInputs.cache
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.AssemblyInfo.cs
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.csproj.CoreCompileInputs.cache
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.dll
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\refint\GameInventoryApp.dll
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.pdb
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\ref\GameInventoryApp.dll
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\bin\Debug\net9.0\GameInventoryApp.exe
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\bin\Debug\net9.0\GameInventoryApp.runtimeconfig.json
+C:\Users\schoo\OneDrive\Рабочий стол\GameInventory\GameInventoryApp\GameInventoryApp\obj\Debug\net9.0\GameInventoryApp.genruntimeconfig.cache
