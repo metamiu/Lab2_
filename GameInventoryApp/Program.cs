@@ -18,7 +18,7 @@ namespace GameInventoryApp
             Inventory inventory = new Inventory();
             WeaponBuilder builder = new WeaponBuilder();
 
-            // 1. ИГРОК МОЖЕТ ДОБАВЛЯТЬ РАЗНЫЕ ТИПЫ ПРЕДМЕТОВ
+            // добавление разных типов предметлв
 
             Weapon sword = builder
                 .SetId(1)
@@ -28,55 +28,53 @@ namespace GameInventoryApp
 
             Weapon axe = builder
                 .SetId(2)
-                .SetName("Топор рубаки")
+                .SetName("Топор")
                 .SetDamage(15)
                 .Build();
 
-            Armor armor = new Armor(3, "Кожаная броня", 5, new ArmorUpgradeStrategy());
+            Armor armor = new Armor(3, "Алмазная броня", 5, new ArmorUpgradeStrategy());
             Potion potion = new Potion(4, "Малое зелье лечения", 20);
-            QuestItem questItem = new QuestItem(5, "Амулет древних", "Нужен для открытия портала");
+            QuestItem questItem = new QuestItem(5, "Амулет древних орков", "Нужен для открытия портала в мир кубов");
 
-            inventory.AddItem(sword);      // оружие
-            inventory.AddItem(axe);        // ещё оружие
-            inventory.AddItem(armor);      // броня
-            inventory.AddItem(potion);     // зелье
-            inventory.AddItem(questItem);  // квестовый предмет
+            inventory.AddItem(sword);      
+            inventory.AddItem(axe);        
+            inventory.AddItem(armor);      
+            inventory.AddItem(potion);     
+            inventory.AddItem(questItem);  
 
             PrintInventory(inventory, "После добавления разных типов предметов");
 
-            // 2. УЧЁТ УНИКАЛЬНЫХ СВОЙСТВ (урон, защита и т.п.)
+            // уникальные свойства
 
             Console.WriteLine("У меча урон: " + sword.Damage);
             Console.WriteLine("У брони защита: " + armor.Defense);
 
-            // 3. ЭКИПИРОВКА И ИСПОЛЬЗОВАНИЕ ПРЕДМЕТОВ
+            // экипировка
 
-            inventory.EquipWeapon(1);  // экипируем меч
-            inventory.EquipArmor(3);   // экипируем броню
+            inventory.EquipWeapon(1);  
+            inventory.EquipArmor(3);   
 
             PrintInventory(inventory, "После экипировки меча и брони");
 
-            // Используем зелье – оно должно пропасть из инвентаря
             inventory.UsePotion(4);
 
-            PrintInventory(inventory, "После использования зелья (должно исчезнуть)");
+            PrintInventory(inventory, "После использования зельяп");
 
-            // 4. КОМБИНИРОВАНИЕ И УЛУЧШЕНИЕ ПРЕДМЕТОВ
+            // комбинирование и улучшение предметов
 
-            Console.WriteLine("У меча ДО улучшения: урон = " + sword.Damage + ", уровень = " + sword.Level);
+            Console.WriteLine("У меча до улучшения: урон = " + sword.Damage + ", уровень = " + sword.Level);
 
-            // Улучшаем меч через стратегию
+            
             inventory.UpgradeItem(1);
 
-            Console.WriteLine("У меча ПОСЛЕ улучшения: урон = " + sword.Damage + ", уровень = " + sword.Level);
+            Console.WriteLine("У меча после улучшения: урон = " + sword.Damage + ", уровень = " + sword.Level);
 
-            // Комбинируем меч и топор – топор должен исчезнуть,
-            // а меч стать ещё сильнее
+            // комбинирование оружия
             Console.WriteLine();
-            Console.WriteLine("Комбинируем меч (id=1) и топор (id=2)...");
+            Console.WriteLine("Комбинируем меч и топор ...");
             inventory.CombineWeapons(1, 2);
 
-            PrintInventory(inventory, "После комбинирования оружия (топор исчез, меч усилился)");
+            PrintInventory(inventory, "После комбинирования оружия");
 
             Console.WriteLine("Нажмите Enter для выхода...");
             Console.ReadLine();
